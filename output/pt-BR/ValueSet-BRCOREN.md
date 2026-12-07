@@ -1,0 +1,174 @@
+# Conselhos regionais de Enfermagem do Brasil - Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS v1.0.0
+
+## ValueSet: Conselhos regionais de Enfermagem do Brasil 
+
+ **References** 
+
+* [Profissional RNDS](StructureDefinition-RNDSProfissional.md)
+
+### Definição lógica (CLD)
+
+ 
+
+### Expansão
+
+-------
+
+ [Descrição do(s) quadro(s) acima](http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology). 
+
+
+
+## Resource Content
+
+```json
+{
+  "resourceType" : "ValueSet",
+  "id" : "BRCOREN",
+  "meta" : {
+    "profile" : ["http://hl7.org/fhir/StructureDefinition/shareablevalueset"]
+  },
+  "language" : "pt-BR",
+  "url" : "https://terminologia.saude.gov.br/fhir/ValueSet/BRCOREN",
+  "version" : "1.0.0",
+  "name" : "BRCOREN",
+  "title" : "Conselhos regionais de Enfermagem do Brasil",
+  "status" : "active",
+  "experimental" : false,
+  "date" : "2023-07-18T13:52:24+00:00",
+  "publisher" : "Ministério da Saúde do Brasil",
+  "contact" : [{
+    "name" : "Ministério da Saúde do Brasil",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "http://www.saude.gov.br"
+    },
+    {
+      "system" : "email",
+      "value" : "cgiis.datasus@saude.gov.br"
+    }]
+  }],
+  "description" : "Conjunto de todos os conselhos regionais de enfermagem do Brasil",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "BR"
+    }]
+  }],
+  "purpose" : "O propósito deste conjunto é agrupar todos os conselhos regionais de enfermagem para fins de validação do identificador profissional do enfermeiro",
+  "copyright" : "CC-1.0",
+  "compose" : {
+    "include" : [{
+      "system" : "https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional",
+      "concept" : [{
+        "code" : "https://saude.gov.br/sid/coren-ac",
+        "display" : "COREN-AC"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-al",
+        "display" : "COREN-AL"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-am",
+        "display" : "COREN-AM"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-ap",
+        "display" : "COREN-AP"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-ba",
+        "display" : "COREN-BA"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-ce",
+        "display" : "COREN-CE"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-df",
+        "display" : "COREN-DF"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-es",
+        "display" : "COREN-ES"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-go",
+        "display" : "COREN-GO"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-ma",
+        "display" : "COREN-MA"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-mg",
+        "display" : "COREN-MG"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-ms",
+        "display" : "COREN-MS"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-mt",
+        "display" : "COREN-MT"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-pa",
+        "display" : "COREN-PA"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-pb",
+        "display" : "COREN-PB"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-pe",
+        "display" : "COREN-PE"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-pi",
+        "display" : "COREN-PI"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-pr",
+        "display" : "COREN-PR"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-rj",
+        "display" : "COREN-RJ"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-rn",
+        "display" : "COREN-RN"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-ro",
+        "display" : "COREN-RO"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-rr",
+        "display" : "COREN-RR"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-rs",
+        "display" : "COREN-RS"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-sc",
+        "display" : "COREN-SC"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-se",
+        "display" : "COREN-SE"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-sp",
+        "display" : "COREN-SP"
+      },
+      {
+        "code" : "https://saude.gov.br/sid/coren-to",
+        "display" : "COREN-TO"
+      }]
+    }]
+  }
+}
+
+```

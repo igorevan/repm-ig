@@ -1,0 +1,17 @@
+{
+  "package-id": "br.gov.saude.repm.fhir",
+  "version": "1.0.0",
+  "path": "https://fhir.saude.gov.br/repm/",
+  "mode": "milestone",
+  "status": "release",
+  "sequence": "Releases",
+  "desc": "Primeira versão estável (1.0.0) do Guia de Implementação do REPM.",
+  "changes": "history.html",
+  "first": true,
+  "title": "Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS",
+  "registry-description": "Primeira versão do Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS",
+  "registry-country": "BR",
+  "registry-authority": "Ministério da Saúde do Brasil",
+  "category": "base",
+  "introduction": "Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS, desenvolvido pelo Ministério da Saúde do Brasil."
+}

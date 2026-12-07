@@ -1,0 +1,13 @@
+REPMRNDSIG
+=========================================
+
+/home/igor/repm-ig/input/resources/StructureDefinition-BRProblemaDiagnostico.xml: line 0, col 0, Error - The extension slice 'Condition.subject.extension:unidentifiedPatient.extension:operator' is not one of the extensions defined by the extension 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0|1.0.0' (BUSINESSRULE)
+/home/igor/repm-ig/input/resources/StructureDefinition-BRProblemaDiagnostico.xml: line 1, col 178565, Error - Constraint failed: eld-2: 'Min <= Max (min.empty() or max.empty() or (max = '*') or iif(max != '*', min <= max.toInteger()))' at Condition.subject.extension:unidentifiedPatient.extension (INVARIANT)
+/home/igor/repm-ig/input/resources/StructureDefinition-BRProblemaDiagnostico.xml: line 1, col 246726, Error - No instance can meet the cardinality rules for Condition.subject.extension:unidentifiedPatient.extension: the minimum 4 (from Condition.subject.extension:unidentifiedPatient.extension) is greater than the maximum 3 (from Condition.subject.extension:unidentifiedPatient.extension) (BUSINESSRULE)
+/home/igor/repm-ig/input/resources/StructureDefinition-RNDSPrescricaoMedicamento.xml: line 0, col 0, Error - Este elemento tem um Binding, mas os tipos [Reference] não tornam este tipo de restrição relevante (BUSINESSRULE)
+/home/igor/repm-ig/input/resources/StructureDefinition-RNDSPrescricaoMedicamento.xml: line 0, col 0, Error - O elemento MedicationRequest.medication[x] tem uma ligação, mas não existem tipos ligáveis [Reference] (BUSINESSRULE)
+/home/igor/repm-ig/input/resources/StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.json: line 0, col 0, Error - The slice definition for Composition.section has a minimum of 1 but the slices add up to a minimum of 2 (VALUE)
+/home/igor/repm-ig/input/resources/StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.json: line 1, col 220916, Error - Error in constraint 'date-1' on element Composition.date with expression 'value.matches('^(200[1-9]|20[1-9]\\d|[2-9]\\d{3})-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$')': Erro ao avaliar a expressão FHIRPath: A função matches só pode ser usada em string, uri, url, code, id mas encontrou [http://hl7.org/fhir/StructureDefinition/dateTime] (@char 7) (INVALID)
+
+err = 7, warn = 0, info = 0, broken links = 0
+IG Publisher Version: 3.0.9

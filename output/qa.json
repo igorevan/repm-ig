@@ -1,0 +1,20 @@
+{
+  "url" : "https://fhir.saude.gov.br/repm/ImplementationGuide/br.gov.saude.repm.fhir",
+  "name" : "REPMRNDSIG",
+  "title" : "Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS",
+  "description" : "Guia de Implementação da Rede Nacional de Dados em Saúde (RNDS)",
+  "status" : "active",
+  "package-id" : "br.gov.saude.repm.fhir",
+  "ig-ver" : "1.0.0",
+  "date" : "Mon, 07 Dec, 2026 16:35:08 -0300",
+  "dateISO8601" : "2026-12-07T16:35:08-03:00",
+  "errs" : 7,
+  "warnings" : 0,
+  "hints" : 0,
+  "broken-links" : 0,
+  "suppressed-hints" : 42,
+  "suppressed-warnings" : 88,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 4418239872
+}
