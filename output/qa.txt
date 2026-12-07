@@ -3,7 +3,7 @@ REPMRNDSIG : Validation Results
 
 err = 7, warn = 0, info = 0, broken links = 0
 IG Publisher Version: 3.0.9
-Generated Mon Dec 07 16:37:38 BRT 2026. FHIR version 4.0.1 for br.gov.saude.repm.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/repm)
+Generated Mon Dec 07 17:34:03 BRT 2026. FHIR version 4.0.1 for br.gov.saude.repm.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/repm)
  Build Errors : 0 / 0 / 0
  /home/igor/repm-ig/input/examples/example-repm-01-sucesso : 0 / 2 / 3
  /home/igor/repm-ig/input/examples/example-repm-02-cpf-crm-rqe : 0 / 2 / 3

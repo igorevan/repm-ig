@@ -35,3 +35,47 @@ A [Portaria GM/MS Nº 6.100, de 17 de dezembro de 2024](https://bvsms.saude.gov.
 
  Segue abaixo o modelo de informação para o REPM: 
 
+| | | | | | |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | Identificação da Prescrição | SECTION | 1..1 | Bloco de informações de identificação do registro enviado à RNDS | N/A |
+| 2 | Identificação da Prescrição no Sistema de Origem | II | 1..1 | Id no sistema de origem. | `Bundle.identifier.value``MedicationRequest.groupIdentifier.value` |
+| 1 | Identificação do Indivíduo da Prescrição | SECTION | 1..1 | Bloco de informações referentes ao indivíduo ao qual o medicamento foi prescrito e seu respectivo responsável | N/A |
+| 2 | Documento de Identificação do Indivíduo | II | 1..1 | Identificação unívoca do usuário das ações e serviços de saúde, mediante número único válido em todo o território nacional, sendo:* Cartão Nacional de Saúde (CNS)
+* Cadastro de Pessoa Física (CPF)
+ | `Composition.subject.identifier.value``MedicationRequest.subject.identifier.value``Condition.subject.identifier.value` |
+| 2 | Documento de Identificação do Responsável pelo Indivíduo | II | 0..1 | Identificação do responsável pelo usuário das ações e serviços de saúde, quando exigido por legislação, mediante número único válido em todo o território nacional, sendo:* Cartão Nacional de Saúde (CNS)
+* Cadastro de Pessoa Física (CPF)
+ | `MedicationRequest.supportingInformation.identifier.value` |
+| 1 | Motivo de a Prescrição ser realizada | SECTION | 1..1 | Bloco de informações referentes ao motivo de a prescrição ser realizada | N/A |
+| 1 | Entrada de Motivo da Prescrição | N/A | 1..* | N/A | `Composition.section.entry` |
+| 2 | Motivo da Prescrição | CD | 1..1 | Conforme:* Classificação Internacional de Doenças - CID
+* Classificação Internacional de Atenção Primária - CIAP
+ | `Condition.code.coding.code` |
+| 2 | Terminologia | URI | 1..1 | Terminologia do Motivo de a Prescrição ser realizada. | `Condition.code.coding.system` |
+| 2 | Versão da Terminologia | ST | 0..1 | Versão da Terminologia do Motivo de a Prescrição ser realizada. | `Condition.code.coding.version` |
+| 1 | Detalhes da Prescrição de Medicamento | SECTION | 1..1 | Bloco de informações referentes ao profissional prescritor e estabelecimento de saúde | N/A |
+| 2 | Inscrição no Cadastro Nacional de Estabelecimento de Saúde (CNES) | II | 1..1 | Identificação unívoca do estabelecimento prescritor, mediante número único válido em todo o território nacional, sendo:* Cadastro Nacional de Estabelecimentos de Saúde (CNES)
+ | `Organization.identifier.value` |
+| 2 | Data e Hora de Emissão da Prescrição | TS | 1..1 | Data e hora em que a prescrição de medicamento foi emitida, conforme ISO 8601.Ex.:`2026-07-21T14:50:50-03:00` | `MedicationRequest.authoredOn` |
+| 2 | Profissional Responsável pela Prescrição | CONTAINER | 1..1 | N/A | `MedicationRequest.requester.reference` |
+| 3 | Documento de Identificação do Profissional | II | 1..1 | Identificação unívoca do profissional prescritor, mediante número único válido em todo o território nacional, sendo:* Cartão Nacional de Saúde (CNS)
+* Cadastro de Pessoa Física (CPF)
+ | `Practitioner.identifier:cpf.value``Practitioner.identifier:cns.value` |
+| 3 | Sigla do Conselho Profissional ou RMS | CD | 1..1 | Indica a entidade de conselho profissional do prescritor. | `Practitioner.identifier.system` |
+| 3 | Unidade Federativa do Conselho Profissional ou RMS | CD | 1..1 | Sigla da Unidade Federativa onde o profissional possui registro. | `Practitioner.identifier.system` |
+| 3 | Número do Conselho Profissional ou RMS | ST | 1..1 | Número do Conselho do profissional prescritor ou Registro Único do Ministério da Saúde para médico intercambista participante do Projeto Mais Médicos para o Brasil. | `Practitioner.identifier.value` |
+| 3 | Número do Registro de Qualificação de Especialista (RQE) | ST | 0..1 | Número do Registro de Qualificação de Especialista emitido pelo respectivo conselho. | `Practitioner.identifier.value` |
+| 3 | Especialidade do Profissional | CD | 1..1 | Atividade desempenhada pelo profissional que realizou a emissão da prescrição, de acordo com a Classificação Brasileira de Ocupações - CBO. | `PractitionerRole.code.coding.code` |
+| 1 | Medicamentos Prescritos | SECTION | 1..1 | Bloco de informações referentes ao medicamento prescrito e como deve ser consumido e/ou administrado | N/A |
+| 1 | Entrada de Medicamentos Prescritos | N/A | 1..* | N/A | `Composition.section.entry` |
+| 2 | Número da Receita | II | 0..1 | Número da receita emitido no Sistema Nacional de Controle de Receituários - SNCR. | `MedicationRequest.identifier:sncrNumber.value` |
+| 2 | Medicamento Prescrito | CD | 1..1 | Código do medicamento conforme Ontologia Brasileira de Medicamento - OBM. | `Medication.code.coding.code` |
+| 2 | Terminologia do Medicamento | URI | 1..1 | Terminologia do Medicamento Prescrito. | `Medication.code.coding.system` |
+| 2 | Versão da Terminologia | ST | 0..1 | Versão da Terminologia do Medicamento Prescrito. | `Medication.code.coding.version` |
+| 2 | Quantidade da Dose do Medicamento | PQ | 1..1 | Quantidade da unidade de consumo do medicamento prescrito a cada dose. | `MedicationRequest.dosageInstruction.doseAndRate.doseQuantity` |
+| 2 | Duração do Tratamento Medicamentoso | PQ | 1..1 | Duração do tratamento medicamentoso. | `MedicationRequest.dosageInstruction.timing.repeat` |
+| 2 | Frequência de Uso do Medicamento | PQ | 1..1 | Frequência de uso do medicamento prescrito. | `MedicationRequest.dosageInstruction.timing.repeat.frequency` |
+| 2 | Instruções ou Orientações | ST | 0..1 | Instruções e orientações referentes ao uso do medicamento prescrito, quando necessário. | `MedicationRequest.dosageInstruction.additionalInstruction` |
+| 1 | Assinatura Eletrônica | SECTION | 1..1 | N/A | N/A |
+| 2 | Assinatura Eletrônica do Profissional Responsável pela Prescrição | ED | 1..1 | Assinatura eletrônica conforme regras definidas pelo DATASUS. | `Bundle.signature` |
+
