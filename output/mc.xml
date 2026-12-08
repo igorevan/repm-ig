@@ -14,7 +14,7 @@
     produção na rede.</p>
 
   <a name="bundle-repm"> </a>
-  <h3>Bundle de Envio do repm</h3>
+  <h3>Bundle de Envio do REPM</h3>
   <p>O diagrama abaixo apresenta o pacote <i>Bundle</i> no qual é condensado o REPM, referenciando
     todos os dados relevantes para caracterizar um Registro Eletrônico de Prescrição de Medicamentos.</p>
 
@@ -169,7 +169,46 @@
       RNDSRegistroEletronicoPrescricaoMedicamentos</a> [<code>Composition</code>] e os
     demais Recursos FHIR apresentados abaixo.</p>
 
-
+  <table class="grid">
+    <thead>
+      <tr style="background-color: #538ce9">
+        <th>Resource</th>
+        <th>Profile</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Composition</td>
+        <td>
+          <code><a href="StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html">RNDSRegistroEletronicoPrescricaoMedicamentos</a></code>
+        </td>
+      </tr>
+      <tr>
+        <td>MedicationRequest</td>
+        <td><code><a href="StructureDefinition-RNDSPrescricaoMedicamento.html">RNDSPrescricaoMedicamento</a></code></td>
+      </tr>
+      <tr>
+        <td>Medication</td>
+        <td><code><a href="StructureDefinition-RNDSMedicamento.html">RNDSMedicamento</a></code></td>
+      </tr>
+      <tr>
+        <td>Condition</td>
+        <td><code><a href="StructureDefinition-BRProblemaDiagnostico.html">BRProblemaDiagnostico</a></code></td>
+      </tr>
+      <tr>
+        <td>PractitionerRole</td>
+        <td><code><a href="StructureDefinition-RNDSLotacaoProfissional.html">RNDSLotacaoProfissional</a></code></td>
+      </tr>
+      <tr>
+        <td>Practitioner</td>
+        <td><code><a href="StructureDefinition-RNDSProfissional.html">RNDSProfissional</a></code></td>
+      </tr>
+      <tr>
+        <td>Organization</td>
+        <td><code><a href="StructureDefinition-RNDSEstabelecimentoSaude.html">RNDSEstabelecimentoSaude</a></code></td>
+      </tr>
+    </tbody>
+  </table>
 
   <p>Perfis dos tipos <i>ValueSet</i> e <i>CodeSystem</i> estão associados a recursos
     terminológicos. No contexto do REPM e nos domínios utilizados, foram criados <i>CodeSystems</i>

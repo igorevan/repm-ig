@@ -8,7 +8,7 @@
 
 Foi criado um [Projeto Rede Nacional de Dados em Saúde](https://simplifier.net/redenacionaldedadosemsaude/), na plataforma [SIMPLIFIER.NET](https://simplifier.net/), para a publicação e distribuição dos perfis relacionados aos documentos computacionais em produção na rede.
 
-### Bundle de Envio do repm
+### Bundle de Envio do REPM
 
 O diagrama abaixo apresenta o pacote *Bundle* no qual é condensado o REPM, referenciando todos os dados relevantes para caracterizar um Registro Eletrônico de Prescrição de Medicamentos.
 
@@ -17,6 +17,16 @@ O diagrama abaixo apresenta o pacote *Bundle* no qual é condensado o REPM, refe
 ### Recursos FHIR
 
  O modelo computacional do REPM é definido pelo perfil [ RNDSRegistroEletronicoPrescricaoMedicamentos](StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.md) [`Composition`] e os demais Recursos FHIR apresentados abaixo.
+
+| | |
+| :--- | :--- |
+| Composition | `[RNDSRegistroEletronicoPrescricaoMedicamentos](StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.md)` |
+| MedicationRequest | `[RNDSPrescricaoMedicamento](StructureDefinition-RNDSPrescricaoMedicamento.md)` |
+| Medication | `[RNDSMedicamento](StructureDefinition-RNDSMedicamento.md)` |
+| Condition | `[BRProblemaDiagnostico](StructureDefinition-BRProblemaDiagnostico.md)` |
+| PractitionerRole | `[RNDSLotacaoProfissional](StructureDefinition-RNDSLotacaoProfissional.md)` |
+| Practitioner | `[RNDSProfissional](StructureDefinition-RNDSProfissional.md)` |
+| Organization | `[RNDSEstabelecimentoSaude](StructureDefinition-RNDSEstabelecimentoSaude.md)` |
 
 Perfis dos tipos *ValueSet* e *CodeSystem* estão associados a recursos terminológicos. No contexto do REPM e nos domínios utilizados, foram criados *CodeSystems* específicos definidos pelo [Comitê Gestor de Saúde Digital (CGSD)](https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/cgsd).
 
