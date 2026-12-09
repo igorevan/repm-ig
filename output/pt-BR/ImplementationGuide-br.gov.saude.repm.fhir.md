@@ -15,7 +15,7 @@
   "title" : "Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-08T11:03:22-03:00",
+  "date" : "2026-12-09T16:08:36-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -1305,10 +1305,6 @@
     {
       "code" : "path-resource",
       "value" : "fsh-generated/resources"
-    },
-    {
-      "code" : "path-pages",
-      "value" : "template/config"
     },
     {
       "code" : "path-pages",

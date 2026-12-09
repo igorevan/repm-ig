@@ -29,6 +29,7 @@
   	<!-- Placeholder for child template CSS declarations -->
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -44,7 +45,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -161,6 +162,10 @@
       </li>
     </ul>
   </li>
+
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
+  </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
 
@@ -270,8 +275,8 @@
 
 &lt;http://hl7.org/fhir/Bundle/example-repm-02-cpf-crm-rqe&gt; a fhir:Bundle ;
   <a href="http://hl7.org/fhir/R4/rdf.html#tree-root">fhir:nodeRole</a> fhir:treeRoot ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Bundle.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;example-repm-02-cpf-crm-rqe&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Bundle.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;example-repm-02-cpf-crm-rqe&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
   <a href="http://hl7.org/fhir/R4/bundle.html#Bundle.identifier">fhir:Bundle.identifier</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">fhir:Identifier.system</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#uri">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-12345&quot; ] ;
      <a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">fhir:Identifier.value</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#string">fhir:value</a> &quot;36646634-dc6c-44dc-af3b-69813c74ae15&quot; ]
@@ -342,16 +347,16 @@
   ] .
 
 &lt;urn:uuid:ff8b75a1-0f88-4118-ac76-5cce91d85e2f&gt; <a href="http://hl7.org/fhir/R4/composition.html">a</a> fhir:Composition ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Composition.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;ff8b75a1-0f88-4118-ac76-5cce91d85e2f&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Composition.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;ff8b75a1-0f88-4118-ac76-5cce91d85e2f&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Composition.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Composition.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Composition_ff8b75a1-0f88-4118-ac76-5cce91d85e2f\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: Composition ff8b75a1-0f88-4118-ac76-5cce91d85e2f&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;ff8b75a1-0f88-4118-ac76-5cce91d85e2f\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcff8b75a1-0f88-4118-ac76-5cce91d85e2f\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html\&quot;&gt;Registro Eletrônico da Prescrição de Medicamentos - REPM&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Final&lt;/p&gt;&lt;p&gt;&lt;b&gt;type&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRTipoDocumento REPM}\&quot;&gt;Registro Eletrônico da Prescrição de Medicamento&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;date&lt;/b&gt;: 2026-06-15&lt;/p&gt;&lt;p&gt;&lt;b&gt;author&lt;/b&gt;: Identifier: &lt;code&gt;http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0&lt;/code&gt;/2492555&lt;/p&gt;&lt;p&gt;&lt;b&gt;title&lt;/b&gt;: Registro Eletrônico da Prescrição de Medicamentos&lt;/p&gt;&lt;/div&gt;&quot;
   ] ;
@@ -420,8 +425,8 @@
   ] .
 
 &lt;urn:uuid:8f1adde5-1d9d-4638-9389-53643121ab2b&gt; <a href="http://hl7.org/fhir/R4/condition.html">a</a> fhir:Condition ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Condition.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;8f1adde5-1d9d-4638-9389-53643121ab2b&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;8f1adde5-1d9d-4638-9389-53643121ab2b&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.lastUpdated">fhir:Meta.lastUpdated</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#instant">fhir:value</a> &quot;2026-03-25T17:37:55-03:00&quot;^^xsd:dateTime ] ;
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico&quot; ;
@@ -429,8 +434,8 @@
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Condition.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Condition_8f1adde5-1d9d-4638-9389-53643121ab2b\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: Condition 8f1adde5-1d9d-4638-9389-53643121ab2b&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;8f1adde5-1d9d-4638-9389-53643121ab2b\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hc8f1adde5-1d9d-4638-9389-53643121ab2b\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Última atualização: 2026-03-25 17:37:55-0300&lt;/p&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-BRProblemaDiagnostico.html\&quot;&gt;ProblemaDiagnóstico&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRCID10 I10}\&quot;&gt;Hipertensão essencial (primária)&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: Identifier: &lt;code&gt;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0&lt;/code&gt;/700004841233002&lt;/p&gt;&lt;/div&gt;&quot;
   ] ;
@@ -449,8 +454,8 @@
   ] .
 
 &lt;urn:uuid:a94e4d55-51b1-4650-ba6c-bd1bd6ac6d52&gt; <a href="http://hl7.org/fhir/R4/condition.html">a</a> fhir:Condition ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Condition.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;a94e4d55-51b1-4650-ba6c-bd1bd6ac6d52&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Condition.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;a94e4d55-51b1-4650-ba6c-bd1bd6ac6d52&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.lastUpdated">fhir:Meta.lastUpdated</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#instant">fhir:value</a> &quot;2026-03-25T17:37:55-03:00&quot;^^xsd:dateTime ] ;
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico&quot; ;
@@ -458,8 +463,8 @@
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Condition.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Condition.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Condition_a94e4d55-51b1-4650-ba6c-bd1bd6ac6d52\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: Condition a94e4d55-51b1-4650-ba6c-bd1bd6ac6d52&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;a94e4d55-51b1-4650-ba6c-bd1bd6ac6d52\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hca94e4d55-51b1-4650-ba6c-bd1bd6ac6d52\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Última atualização: 2026-03-25 17:37:55-0300&lt;/p&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-BRProblemaDiagnostico.html\&quot;&gt;ProblemaDiagnóstico&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRCIAP2 L18}\&quot;&gt;Dores musculares&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: Identifier: &lt;code&gt;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0&lt;/code&gt;/700004841233002&lt;/p&gt;&lt;/div&gt;&quot;
   ] ;
@@ -478,16 +483,16 @@
   ] .
 
 &lt;urn:uuid:ec918ffe-23e1-42bc-8eb4-5f32fc6200d7&gt; <a href="http://hl7.org/fhir/R4/medicationrequest.html">a</a> fhir:MedicationRequest ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;ec918ffe-23e1-42bc-8eb4-5f32fc6200d7&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;ec918ffe-23e1-42bc-8eb4-5f32fc6200d7&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSPrescricaoMedicamento&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSPrescricaoMedicamento&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#MedicationRequest.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;MedicationRequest_ec918ffe-23e1-42bc-8eb4-5f32fc6200d7\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: MedicationRequest ec918ffe-23e1-42bc-8eb4-5f32fc6200d7&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;ec918ffe-23e1-42bc-8eb4-5f32fc6200d7\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcec918ffe-23e1-42bc-8eb4-5f32fc6200d7\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSPrescricaoMedicamento.html\&quot;&gt;Prescrição de Medicamento - RNDS&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;identifier&lt;/b&gt;: &lt;code&gt;http://www.saude.gov.br/fhir/r4/NamingSystem/prescription-item-id&lt;/code&gt;/ec918ffe-23e1-42bc-8eb4-5f32fc6200d7&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Active&lt;/p&gt;&lt;p&gt;&lt;b&gt;intent&lt;/b&gt;: Order&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://terminology.hl7.org/CodeSystem/medicationrequest-category community}\&quot;&gt;Community&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;medication&lt;/b&gt;: &lt;a href=\&quot;Bundle-example-repm-01-sucesso.html#urn-uuid-2128aca6-3538-4a70-afbf-a383b27ccd9c\&quot;&gt;Medication Acetilcisteína 600mg Comprimido efervescente&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: Identifier: &lt;code&gt;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0&lt;/code&gt;/700004841233002&lt;/p&gt;&lt;p&gt;&lt;b&gt;authoredOn&lt;/b&gt;: 2026-06-15 07:21:52-0300&lt;/p&gt;&lt;p&gt;&lt;b&gt;requester&lt;/b&gt;: &lt;a href=\&quot;Bundle-example-repm-01-sucesso.html#urn-uuid-6d8d2486-0d15-4e6d-bd63-a732eb9f80e0\&quot;&gt;Anonymous Practitioner (Tax ID number: 05507028141): MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA at Unnamed Organization (https://saude.gov.br/sid/cnes#2492555)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;groupIdentifier&lt;/b&gt;: &lt;code&gt;http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-3061&lt;/code&gt;/ae2f417f-963d-460a-ab7a-68d7285cb5c3&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;dosageInstruction&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;text&lt;/b&gt;: Posologia: 1 comprimido, pela noite.&lt;/p&gt;&lt;p&gt;&lt;b&gt;timing&lt;/b&gt;: Contagem 1  times, Noite, Uma vez&lt;/p&gt;&lt;p&gt;&lt;b&gt;route&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRViaAdministracao 10907}\&quot;&gt;Oral&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;DoseAndRates&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;Dose[x]&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;1.0 Comprimido&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Detalhes: Unidade de Medida código19 = 'Comprimido')&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/blockquote&gt;&lt;h3&gt;DispenseRequests&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;ValidityPeriod&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Quantity&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;2026-06-15 00:00:00+0000 --&amp;gt; 2026-06-24 00:00:00+0000&lt;/td&gt;&lt;td&gt;10&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&quot;
   ] ;
@@ -565,16 +570,16 @@
   ] .
 
 &lt;urn:uuid:2128aca6-3538-4a70-afbf-a383b27ccd9c&gt; <a href="http://hl7.org/fhir/R4/medication.html">a</a> fhir:Medication ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;2128aca6-3538-4a70-afbf-a383b27ccd9c&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;2128aca6-3538-4a70-afbf-a383b27ccd9c&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSMedicamento&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSMedicamento&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Medication.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Medication_2128aca6-3538-4a70-afbf-a383b27ccd9c\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: Medication 2128aca6-3538-4a70-afbf-a383b27ccd9c&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;2128aca6-3538-4a70-afbf-a383b27ccd9c\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hc2128aca6-3538-4a70-afbf-a383b27ccd9c\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSMedicamento.html\&quot;&gt;Medicamento&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRObmVMP @brasil24441574805}\&quot;&gt;Dimesilato de Lisdexanfetamina 30mg Cápsula&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;form&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRUnidadeMedida 19}\&quot;&gt;Comprimido&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&quot;
   ] ;
@@ -594,16 +599,16 @@
   ] .
 
 &lt;urn:uuid:5923026f-c64b-42b7-81b8-c282c7822828&gt; <a href="http://hl7.org/fhir/R4/medicationrequest.html">a</a> fhir:MedicationRequest ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;5923026f-c64b-42b7-81b8-c282c7822828&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;5923026f-c64b-42b7-81b8-c282c7822828&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSPrescricaoMedicamento&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSPrescricaoMedicamento&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#MedicationRequest.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;MedicationRequest_5923026f-c64b-42b7-81b8-c282c7822828\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: MedicationRequest 5923026f-c64b-42b7-81b8-c282c7822828&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;5923026f-c64b-42b7-81b8-c282c7822828\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hc5923026f-c64b-42b7-81b8-c282c7822828\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSPrescricaoMedicamento.html\&quot;&gt;Prescrição de Medicamento - RNDS&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;identifier&lt;/b&gt;: &lt;code&gt;http://www.saude.gov.br/fhir/r4/NamingSystem/prescription-item-id&lt;/code&gt;/5923026f-c64b-42b7-81b8-c282c7822828&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Active&lt;/p&gt;&lt;p&gt;&lt;b&gt;intent&lt;/b&gt;: Order&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://terminology.hl7.org/CodeSystem/medicationrequest-category community}\&quot;&gt;Community&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;medication&lt;/b&gt;: &lt;a href=\&quot;Bundle-example-repm-01-sucesso.html#urn-uuid-caeae3db-3336-4d2d-b66c-502a062007b4\&quot;&gt;Medication Dimesilato de Lisdexanfetamina 30mg Cápsula&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: Identifier: &lt;code&gt;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0&lt;/code&gt;/700004841233002&lt;/p&gt;&lt;p&gt;&lt;b&gt;authoredOn&lt;/b&gt;: 2026-06-15 07:21:52-0300&lt;/p&gt;&lt;p&gt;&lt;b&gt;requester&lt;/b&gt;: &lt;a href=\&quot;Bundle-example-repm-01-sucesso.html#urn-uuid-6d8d2486-0d15-4e6d-bd63-a732eb9f80e0\&quot;&gt;Anonymous Practitioner (Tax ID number: 05507028141): MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA at Unnamed Organization (https://saude.gov.br/sid/cnes#2492555)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;groupIdentifier&lt;/b&gt;: &lt;code&gt;http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-3061&lt;/code&gt;/ae2f417f-963d-460a-ab7a-68d7285cb5c3&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;dosageInstruction&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;text&lt;/b&gt;: Posologia: 1 comprimido, a cada 12 horas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;timing&lt;/b&gt;: Contagem 1  times, Uma vez&lt;/p&gt;&lt;p&gt;&lt;b&gt;route&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRViaAdministracao 10907}\&quot;&gt;Oral&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;DoseAndRates&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;Dose[x]&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;1.0 Comprimido&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Detalhes: Unidade de Medida código19 = 'Comprimido')&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/blockquote&gt;&lt;h3&gt;DispenseRequests&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;ValidityPeriod&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Quantity&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;2026-06-15 00:00:00+0000 --&amp;gt; 2026-06-19 00:00:00+0000&lt;/td&gt;&lt;td&gt;10&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&quot;
   ] ;
@@ -677,16 +682,16 @@
   ] .
 
 &lt;urn:uuid:caeae3db-3336-4d2d-b66c-502a062007b4&gt; <a href="http://hl7.org/fhir/R4/medication.html">a</a> fhir:Medication ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;caeae3db-3336-4d2d-b66c-502a062007b4&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;caeae3db-3336-4d2d-b66c-502a062007b4&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSMedicamento&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSMedicamento&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Medication.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Medication_caeae3db-3336-4d2d-b66c-502a062007b4\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: Medication caeae3db-3336-4d2d-b66c-502a062007b4&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;caeae3db-3336-4d2d-b66c-502a062007b4\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hccaeae3db-3336-4d2d-b66c-502a062007b4\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSMedicamento.html\&quot;&gt;Medicamento&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRObmVMP @brasil27983500460}\&quot;&gt;Acetilcisteína 600mg Comprimido efervescente&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;form&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRUnidadeMedida 19}\&quot;&gt;Comprimido&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&quot;
   ] ;
@@ -706,16 +711,16 @@
   ] .
 
 &lt;urn:uuid:9da5eb87-f7a6-4ca1-ac8a-830e03d61a60&gt; <a href="http://hl7.org/fhir/R4/medicationrequest.html">a</a> fhir:MedicationRequest ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;9da5eb87-f7a6-4ca1-ac8a-830e03d61a60&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;9da5eb87-f7a6-4ca1-ac8a-830e03d61a60&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSPrescricaoMedicamento&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSPrescricaoMedicamento&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#MedicationRequest.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#MedicationRequest.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;MedicationRequest_9da5eb87-f7a6-4ca1-ac8a-830e03d61a60\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: MedicationRequest 9da5eb87-f7a6-4ca1-ac8a-830e03d61a60&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;9da5eb87-f7a6-4ca1-ac8a-830e03d61a60\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hc9da5eb87-f7a6-4ca1-ac8a-830e03d61a60\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSPrescricaoMedicamento.html\&quot;&gt;Prescrição de Medicamento - RNDS&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;identifier&lt;/b&gt;: &lt;code&gt;http://www.saude.gov.br/fhir/r4/NamingSystem/prescription-item-id&lt;/code&gt;/5923026f-c64b-42b7-81b8-c282c7822828&lt;/p&gt;&lt;p&gt;&lt;b&gt;status&lt;/b&gt;: Active&lt;/p&gt;&lt;p&gt;&lt;b&gt;intent&lt;/b&gt;: Order&lt;/p&gt;&lt;p&gt;&lt;b&gt;category&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://terminology.hl7.org/CodeSystem/medicationrequest-category community}\&quot;&gt;Community&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;medication&lt;/b&gt;: &lt;a href=\&quot;Bundle-example-repm-01-sucesso.html#urn-uuid-6b4d738a-6de7-4f5d-92b1-23512f4555e9\&quot;&gt;Medication Dipirona Monoidratada 500mg comprimido&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;subject&lt;/b&gt;: Identifier: &lt;code&gt;http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0&lt;/code&gt;/700004841233002&lt;/p&gt;&lt;p&gt;&lt;b&gt;authoredOn&lt;/b&gt;: 2026-06-15 07:21:52-0300&lt;/p&gt;&lt;p&gt;&lt;b&gt;requester&lt;/b&gt;: &lt;a href=\&quot;Bundle-example-repm-01-sucesso.html#urn-uuid-6d8d2486-0d15-4e6d-bd63-a732eb9f80e0\&quot;&gt;Anonymous Practitioner (Tax ID number: 05507028141): MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA at Unnamed Organization (https://saude.gov.br/sid/cnes#2492555)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;groupIdentifier&lt;/b&gt;: &lt;code&gt;http://www.saude.gov.br/fhir/r4/NamingSystem/BRRNDS-3061&lt;/code&gt;/ae2f417f-963d-460a-ab7a-68d7285cb5c3&lt;/p&gt;&lt;blockquote&gt;&lt;p&gt;&lt;b&gt;dosageInstruction&lt;/b&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;text&lt;/b&gt;: Posologia: 1 comprimido, a cada 6 horas.&lt;/p&gt;&lt;p&gt;&lt;b&gt;patientInstruction&lt;/b&gt;: SE DOR OU FEBRE.&lt;/p&gt;&lt;p&gt;&lt;b&gt;timing&lt;/b&gt;: Contagem 1  times, Uma vez&lt;/p&gt;&lt;p&gt;&lt;b&gt;route&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRViaAdministracao 10907}\&quot;&gt;Oral&lt;/span&gt;&lt;/p&gt;&lt;h3&gt;DoseAndRates&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;Dose[x]&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;1.0 Comprimido&lt;span style=\&quot;background: LightGoldenRodYellow\&quot;&gt; (Detalhes: Unidade de Medida código19 = 'Comprimido')&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/blockquote&gt;&lt;h3&gt;DispenseRequests&lt;/h3&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;-&lt;/td&gt;&lt;td&gt;&lt;b&gt;ValidityPeriod&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Quantity&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;display: none\&quot;&gt;*&lt;/td&gt;&lt;td&gt;2026-06-15 00:00:00+0000 --&amp;gt; 2026-06-19 00:00:00+0000&lt;/td&gt;&lt;td&gt;10&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&quot;
   ] ;
@@ -790,16 +795,16 @@
   ] .
 
 &lt;urn:uuid:6b4d738a-6de7-4f5d-92b1-23512f4555e9&gt; <a href="http://hl7.org/fhir/R4/medication.html">a</a> fhir:Medication ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;6b4d738a-6de7-4f5d-92b1-23512f4555e9&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;6b4d738a-6de7-4f5d-92b1-23512f4555e9&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSMedicamento&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSMedicamento&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Medication.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Medication.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Medication_6b4d738a-6de7-4f5d-92b1-23512f4555e9\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: Medication 6b4d738a-6de7-4f5d-92b1-23512f4555e9&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;6b4d738a-6de7-4f5d-92b1-23512f4555e9\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hc6b4d738a-6de7-4f5d-92b1-23512f4555e9\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSMedicamento.html\&quot;&gt;Medicamento&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;code&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRObmVMP @brasil20832536006}\&quot;&gt;Dipirona Monoidratada 500mg comprimido&lt;/span&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;form&lt;/b&gt;: &lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRUnidadeMedida 19}\&quot;&gt;Comprimido&lt;/span&gt;&lt;/p&gt;&lt;/div&gt;&quot;
   ] ;
@@ -819,16 +824,16 @@
   ] .
 
 &lt;urn:uuid:6d8d2486-0d15-4e6d-bd63-a732eb9f80e0&gt; <a href="http://hl7.org/fhir/R4/practitionerrole.html">a</a> fhir:PractitionerRole ;
-  <a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;6d8d2486-0d15-4e6d-bd63-a732eb9f80e0&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;6d8d2486-0d15-4e6d-bd63-a732eb9f80e0&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSLotacaoProfissional&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSLotacaoProfissional&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#PractitionerRole.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#PractitionerRole.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;PractitionerRole_6d8d2486-0d15-4e6d-bd63-a732eb9f80e0\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: PractitionerRole 6d8d2486-0d15-4e6d-bd63-a732eb9f80e0&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;6d8d2486-0d15-4e6d-bd63-a732eb9f80e0\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hc6d8d2486-0d15-4e6d-bd63-a732eb9f80e0\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSLotacaoProfissional.html\&quot;&gt;RNDSLotacaoProfissional&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Anonymous Practitioner (Tax ID number: 05507028141): MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA at Unnamed Organization (https://saude.gov.br/sid/cnes#2492555)&lt;/p&gt;&lt;hr/&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;background-color: #f3f5da\&quot; title=\&quot;O registo está ativo\&quot;&gt;Ativo:&lt;/td&gt;&lt;td colspan=\&quot;3\&quot;&gt;true&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;background-color: #f3f5da\&quot; title=\&quot;The practitioner who is able to provide the services in this role\&quot;&gt;Practitioner:&lt;/td&gt;&lt;td colspan=\&quot;3\&quot;&gt;&lt;a href=\&quot;Bundle-example-repm-01-sucesso.html#urn-uuid-d22b4781-92d0-42be-82ed-4f8c7a285e2c\&quot;&gt;Anonymous Practitioner (Tax ID number: 05507028141)&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;background-color: #f3f5da\&quot; title=\&quot;The organization where the practitioner performs the roles\&quot;&gt;Organization:&lt;/td&gt;&lt;td colspan=\&quot;3\&quot;&gt;&lt;a href=\&quot;Bundle-example-repm-01-sucesso.html#urn-uuid-a21d5e5b-9443-4b5f-8b6e-866317682293\&quot;&gt;Unnamed Organization (https://saude.gov.br/sid/cnes#2492555)&lt;/a&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;background-color: #f3f5da\&quot; title=\&quot;Roles which this practitioner is authorized to perform for the organization\&quot;&gt;Role:&lt;/td&gt;&lt;td colspan=\&quot;3\&quot;&gt;&lt;span title=\&quot;Códigos:{http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO 225142}\&quot;&gt;MEDICO DA ESTRATEGIA DE SAUDE DA FAMILIA&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&quot;
   ] ;
@@ -849,16 +854,16 @@
   ] .
 
 &lt;urn:uuid:d22b4781-92d0-42be-82ed-4f8c7a285e2c&gt; <a href="http://hl7.org/fhir/R4/practitioner.html">a</a> fhir:Practitioner ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Practitioner.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;d22b4781-92d0-42be-82ed-4f8c7a285e2c&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Practitioner.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;d22b4781-92d0-42be-82ed-4f8c7a285e2c&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSProfissional&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSProfissional&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Practitioner.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Practitioner.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Practitioner_d22b4781-92d0-42be-82ed-4f8c7a285e2c\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: Practitioner d22b4781-92d0-42be-82ed-4f8c7a285e2c&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;d22b4781-92d0-42be-82ed-4f8c7a285e2c\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcd22b4781-92d0-42be-82ed-4f8c7a285e2c\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSProfissional.html\&quot;&gt;Profissional RNDS&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Anonymous Practitioner (Tax ID number: 70471954837)&lt;/p&gt;&lt;hr/&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;background-color: #f3f5da\&quot; title=\&quot;O registo está ativo\&quot;&gt;Ativo:&lt;/td&gt;&lt;td colspan=\&quot;3\&quot;&gt;true&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=\&quot;background-color: #f3f5da\&quot; title=\&quot;Other Ids (see the one above)\&quot;&gt;Other Ids:&lt;/td&gt;&lt;td colspan=\&quot;3\&quot;&gt;&lt;ul&gt;&lt;li&gt;Medical License number/31248&lt;/li&gt;&lt;li&gt;Doctor number/16353885&lt;/li&gt;&lt;/ul&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&quot;
   ] ;
@@ -899,16 +904,16 @@
   <a href="http://hl7.org/fhir/R4/practitioner.html#Practitioner.active">fhir:Practitioner.active</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#boolean">fhir:value</a> &quot;true&quot;^^xsd:boolean] .
 
 &lt;urn:uuid:a21d5e5b-9443-4b5f-8b6e-866317682293&gt; <a href="http://hl7.org/fhir/R4/organization.html">a</a> fhir:Organization ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Organization.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;a21d5e5b-9443-4b5f-8b6e-866317682293&quot;] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Organization.meta">fhir:Resource.meta</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.id">fhir:Resource.id</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#id">fhir:value</a> &quot;a21d5e5b-9443-4b5f-8b6e-866317682293&quot;] ;
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.meta">fhir:Resource.meta</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">fhir:Meta.profile</a> [
        <a href="http://hl7.org/fhir/R4/datatypes.html#canonical">fhir:value</a> &quot;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSEstabelecimentoSaude&quot; ;
        <a href="http://hl7.org/fhir/R4/rdf.html#index">fhir:index</a> -1 ;
        <a href="http://hl7.org/fhir/R4/rdf.html#reference">fhir:link</a> &lt;http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSEstabelecimentoSaude&gt;
      ]
   ] ;
-  <a href="http://hl7.org/fhir/R4/resource.html#Organization.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
-  <a href="http://hl7.org/fhir/R4/domainresource.html#Organization.text">fhir:DomainResource.text</a> [
+  <a href="http://hl7.org/fhir/R4/resource.html#Resource.language">fhir:Resource.language</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;pt-BR&quot;] ;
+  <a href="http://hl7.org/fhir/R4/domainresource.html#DomainResource.text">fhir:DomainResource.text</a> [
      <a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">fhir:Narrative.status</a> [ <a href="http://hl7.org/fhir/R4/datatypes.html#code">fhir:value</a> &quot;generated&quot; ] ;
      fhir:Narrative.div &quot;&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Organization_a21d5e5b-9443-4b5f-8b6e-866317682293\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Narrativa gerada: Organization a21d5e5b-9443-4b5f-8b6e-866317682293&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;a21d5e5b-9443-4b5f-8b6e-866317682293\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hca21d5e5b-9443-4b5f-8b6e-866317682293\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Perfil: &lt;a href=\&quot;StructureDefinition-RNDSEstabelecimentoSaude.html\&quot;&gt;Estabelecimento de Saúde RNDS&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Unnamed Organization (https://saude.gov.br/sid/cnes#2492555)&lt;/p&gt;&lt;hr/&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;background-color: #f3f5da\&quot; title=\&quot;O registo está ativo\&quot;&gt;Ativo:&lt;/td&gt;&lt;td colspan=\&quot;3\&quot;&gt;true&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;&quot;
   ] ;
@@ -981,8 +986,8 @@
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.repm.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-08 11:03:00 -0300">
-    2026-12-08
+  <span title="2026-12-09 16:08:00 -0300">
+    2026-12-09
   </span>
 
           <br/>

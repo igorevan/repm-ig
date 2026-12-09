@@ -1,10 +1,10 @@
 REPMRNDSIG : Validation Results
 =========================================
 
-err = 7, warn = 0, info = 0, broken links = 0
+err = 9, warn = 96, info = 31, broken links = 0
 $--
 Generated $--. FHIR version $-- for br.gov.saude.repm.fhir#$-- (canonical = https://fhir.saude.gov.br/repm)
- Build Errors : 0 / 0 / 0
+ Build Errors : 2 / 13 / 0
  /home/igor/repm-ig/input/examples/example-repm-01-sucesso : 0 / 2 / 3
  /home/igor/repm-ig/input/examples/example-repm-02-cpf-crm-rqe : 0 / 2 / 3
  /home/igor/repm-ig/input/examples/example-repm-03-cns-coren : 0 / 2 / 3
@@ -51,141 +51,270 @@ Generated $--. FHIR version $-- for br.gov.saude.repm.fhir#$-- (canonical = http
 </table>
 
 == n/a ==
+ERROR: ImplementationGuide: The IG's repository has 10 scripts or programs in its root folder (/home/igor/repm-ig): _build.bat, _build.sh, _gencontinuous.bat, _gencontinuous.sh, _genonce.bat, _genonce.sh, _updatePublisher.bat, _updatePublisher.sh, genonce.bat, genonce.sh. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /home/igor/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
+WARNING: /home/igor/repm-ig/output/pt-BR/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/repm-ig/output/pt-BR/mc.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/repm-ig/output/pt-BR/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/repm-ig/output/pt-BR/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/repm-ig/output/index.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/repm-ig/output/mc.xml#/div: The element 'style' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/repm-ig/output/lives.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/repm-ig/output/forms.xml#/div: The element 'iframe' is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)
+WARNING: /home/igor/repm-ig/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
+ERROR: /home/igor/repm-ig/output/pt-BR/StructureDefinition-RNDSPrescricaoMedicamento-definitions.html: The page skips a heading level: <h4> 'Instruções sequenciais' follows <h2> 'Perfil de recurso: Prescrição de Medicamento - RNDS - Des...' (id=root), so it should be <h3>. Heading levels must not skip a level going down (WCAG compliance test)
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
 
 
 == input/examples/example-repm-01-sucesso.json ==
+INFORMATION: Bundle/example-repm-01-sucesso: Bundle.entry[0].resource.status: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+WARNING: Bundle/example-repm-01-sucesso: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/example-repm-01-sucesso: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+INFORMATION: Bundle/example-repm-01-sucesso: Bundle.entry[0].resource.section[0].code: Nenhuma das codificações fornecidas faz parte do conjunto de valores 'Document Type Value Set' (http://hl7.org/fhir/ValueSet/c80-doc-typecodes|4.0.1), pelo que se recomenda que uma codificação provenha deste conjunto de valores (códigos = http://loinc.org#75310-3)
 
 
 == input/examples/example-repm-02-cpf-crm-rqe.json ==
+INFORMATION: Bundle/example-repm-02-cpf-crm-rqe: Bundle.entry[0].resource.status: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+WARNING: Bundle/example-repm-02-cpf-crm-rqe: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/example-repm-02-cpf-crm-rqe: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+INFORMATION: Bundle/example-repm-02-cpf-crm-rqe: Bundle.entry[0].resource.section[0].code: Nenhuma das codificações fornecidas faz parte do conjunto de valores 'Document Type Value Set' (http://hl7.org/fhir/ValueSet/c80-doc-typecodes|4.0.1), pelo que se recomenda que uma codificação provenha deste conjunto de valores (códigos = http://loinc.org#75310-3)
 
 
 == input/examples/example-repm-03-cns-coren.json ==
+INFORMATION: Bundle/example-repm-03-cns-coren: Bundle.entry[0].resource.status: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+WARNING: Bundle/example-repm-03-cns-coren: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/example-repm-03-cns-coren: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+INFORMATION: Bundle/example-repm-03-cns-coren: Bundle.entry[0].resource.section[0].code: Nenhuma das codificações fornecidas faz parte do conjunto de valores 'Document Type Value Set' (http://hl7.org/fhir/ValueSet/c80-doc-typecodes|4.0.1), pelo que se recomenda que uma codificação provenha deste conjunto de valores (códigos = http://loinc.org#75310-3)
 
 
 == input/examples/example-repm-04-ampp-sem-forma.json ==
+INFORMATION: Bundle/example-repm-04-ampp-sem-forma: Bundle.entry[0].resource.status: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+WARNING: Bundle/example-repm-04-ampp-sem-forma: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/example-repm-04-ampp-sem-forma: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+INFORMATION: Bundle/example-repm-04-ampp-sem-forma: Bundle.entry[0].resource.section[0].code: Nenhuma das codificações fornecidas faz parte do conjunto de valores 'Document Type Value Set' (http://hl7.org/fhir/ValueSet/c80-doc-typecodes|4.0.1), pelo que se recomenda que uma codificação provenha deste conjunto de valores (códigos = http://loinc.org#75310-3)
 
 
 == input/examples/example-repm-05-responsavel-paciente.json ==
+INFORMATION: Bundle/example-repm-05-responsavel-paciente: Bundle.entry[0].resource.status: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+WARNING: Bundle/example-repm-05-responsavel-paciente: Bundle.entry[0].resource.subject.identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: Bundle/example-repm-05-responsavel-paciente: Bundle.entry[0].resource.author[0].identifier.system: Não foi possível encontrar uma definição para o valor URL 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+INFORMATION: Bundle/example-repm-05-responsavel-paciente: Bundle.entry[0].resource.section[0].code: Nenhuma das codificações fornecidas faz parte do conjunto de valores 'Document Type Value Set' (http://hl7.org/fhir/ValueSet/c80-doc-typecodes|4.0.1), pelo que se recomenda que uma codificação provenha deste conjunto de valores (códigos = http://loinc.org#75310-3)
 
 
 == input/myig.xml ==
+INFORMATION: Resource: The resource ImplementationGuide/br.gov.saude.repm.fhir could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRCBO.xml ==
+INFORMATION: CodeSystem/BRCBO: CodeSystem.property[0]: Esta propriedade tem apenas um código ('healthcare') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+INFORMATION: CodeSystem/BRCBO: CodeSystem.property[1]: Esta propriedade tem apenas um código ('regulated') e não um URI, pelo que não tem um significado claramente definido no ecossistema terminológico
+WARNING: Resource: The resource CodeSystem/BRCBO should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRCIAP2.xml ==
+WARNING: Resource: The resource CodeSystem/BRCIAP2 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRCID10.xml ==
+WARNING: Resource: The resource CodeSystem/BRCID10 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRConselhoProfissional.json ==
+WARNING: Resource: The resource CodeSystem/BRConselhoProfissional should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRJustificativaIndividuoNaoIdentificado.json ==
+WARNING: Resource: The resource CodeSystem/BRJustificativaIndividuoNaoIdentificado should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRObmAMPP.xml ==
+WARNING: Resource: The resource CodeSystem/BRObmAMPP should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRObmANVISA.xml ==
+WARNING: Resource: The resource CodeSystem/BRObmANVISA should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRObmCATMAT.xml ==
+WARNING: Resource: The resource CodeSystem/BRObmCATMAT should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRObmEAN.xml ==
+WARNING: Resource: The resource CodeSystem/BRObmEAN should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRObmVMP.xml ==
+WARNING: Resource: The resource CodeSystem/BRObmVMP should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRTipoDocumento.xml ==
+WARNING: Resource: The resource CodeSystem/BRTipoDocumento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRUnidadeMedida.xml ==
+WARNING: Resource: The resource CodeSystem/BRUnidadeMedida should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/CodeSystem-BRViaAdministracao.xml ==
+WARNING: Resource: The resource CodeSystem/BRViaAdministracao should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/StructureDefinition-BRIndividuoNaoIdentificado-1.0.json ==
+INFORMATION: Resource: The resource StructureDefinition/BRIndividuoNaoIdentificado-1.0 could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0'): The Implementation Guide contains no examples for this extension
 
 
 == input/resources/StructureDefinition-BRProblemaDiagnostico.xml ==
+WARNING: StructureDefinition.differential.element[22]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Condition.subject is valid constraint on the base because it is not known
 ERROR: StructureDefinition.differential.element[29]: The extension slice 'Condition.subject.extension:unidentifiedPatient.extension:operator' is not one of the extensions defined by the extension 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuoNaoIdentificado-1.0|1.0.0'
+INFORMATION: StructureDefinition.snapshot.element[43]: The slice definition for Condition.subject.extension:unidentifiedPatient.extension has a maximum of 3 but the slices add up to a maximum of 2.147.483.647. Check that this is what is intended
+INFORMATION: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.snapshot.element[4].binding.extension[0]: O extensão http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 está obsoleto com a nota Use additionalBinding extension or element instead
+WARNING: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.snapshot.element[38].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
 ERROR: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.snapshot.element[43]: Constraint failed: eld-2: 'Min <= Max (min.empty() or max.empty() or (max = '*') or iif(max != '*', min <= max.toInteger()))' at Condition.subject.extension:unidentifiedPatient.extension
+WARNING: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.differential.element[22].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.differential.element[22].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.snapshot.element[38].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
 ERROR: StructureDefinition/BRProblemaDiagnostico: StructureDefinition.snapshot: No instance can meet the cardinality rules for Condition.subject.extension:unidentifiedPatient.extension: the minimum 4 (from Condition.subject.extension:unidentifiedPatient.extension) is greater than the maximum 3 (from Condition.subject.extension:unidentifiedPatient.extension)
+INFORMATION: Resource: The resource StructureDefinition/BRProblemaDiagnostico could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRProblemaDiagnostico'): The Implementation Guide contains no examples for this profile
 
 
 == input/resources/StructureDefinition-RNDSEstabelecimentoSaude.xml ==
+INFORMATION: Resource: The resource StructureDefinition/RNDSEstabelecimentoSaude could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSEstabelecimentoSaude'): The Implementation Guide contains no examples for this profile
 
 
 == input/resources/StructureDefinition-RNDSLotacaoProfissional.xml ==
+INFORMATION: Resource: The resource StructureDefinition/RNDSLotacaoProfissional could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSLotacaoProfissional'): The Implementation Guide contains no examples for this profile
 
 
 == input/resources/StructureDefinition-RNDSMedicamento.xml ==
+WARNING: StructureDefinition.differential.element[14]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0 on Medication.manufacturer is valid constraint on the base because it is not known
+WARNING: StructureDefinition/RNDSMedicamento: StructureDefinition.snapshot.element[23].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/RNDSMedicamento: StructureDefinition.differential.element[14].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0'
+WARNING: StructureDefinition/RNDSMedicamento: StructureDefinition.differential.element[14].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+WARNING: StructureDefinition/RNDSMedicamento: StructureDefinition.snapshot.element[23].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRPessoaJuridicaProfissionalLiberal-1.0
+INFORMATION: Resource: The resource StructureDefinition/RNDSMedicamento could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSMedicamento'): The Implementation Guide contains no examples for this profile
 
 
 == input/resources/StructureDefinition-RNDSPrescricaoMedicamento.xml ==
+WARNING: StructureDefinition.differential.element[23]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on MedicationRequest.subject is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[27]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0 on MedicationRequest.encounter is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[29]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on MedicationRequest.supportingInformation is valid constraint on the base because it is not known
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[43].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[58].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0'
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[60].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.differential.element[23].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.differential.element[27].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0'
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.differential.element[29].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.differential.element[23].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.differential.element[27].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.differential.element[29].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[0].constraint[8]: pem-7: O lado esquerdo é inerentemente uma coleção, pelo que a expressão 'MedicationRequest.supportingInformation.identifier.value != MedicationRequest.subject.identifier.value' pode falhar ou devolver falso se houver mais do que um item no conteúdo que está a ser avaliado
 ERROR: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[35]: Este elemento tem um Binding, mas os tipos [Reference] não tornam este tipo de restrição relevante
 ERROR: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[35].binding: O elemento MedicationRequest.medication[x] tem uma ligação, mas não existem tipos ligáveis [Reference]
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[43].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[58].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRContatoAssistencial-1.0
+WARNING: StructureDefinition/RNDSPrescricaoMedicamento: StructureDefinition.snapshot.element[60].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+INFORMATION: Resource: The resource StructureDefinition/RNDSPrescricaoMedicamento could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSPrescricaoMedicamento'): The Implementation Guide contains no examples for this profile
 
 
 == input/resources/StructureDefinition-RNDSProfissional.xml ==
+INFORMATION: Resource: The resource StructureDefinition/RNDSProfissional could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://www.saude.gov.br/fhir/r4/StructureDefinition/RNDSProfissional'): The Implementation Guide contains no examples for this profile
 
 
 == input/resources/StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.json ==
+WARNING: StructureDefinition.differential.element[23]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0 on Composition.subject is valid constraint on the base because it is not known
+WARNING: StructureDefinition.differential.element[34]: Cannot check whether the target profile http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0 on Composition.author is valid constraint on the base because it is not known
 ERROR: StructureDefinition.snapshot.element[85]: The slice definition for Composition.section has a minimum of 1 but the slices add up to a minimum of 2
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.snapshot.element[24].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.snapshot.element[41].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.differential.element[23].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0'
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.differential.element[34].type[0].targetProfile[0]: Não foi possível encontrar uma definição para o URL canónico 'http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0'
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.differential.element[23].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.differential.element[34].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.snapshot.element[0].constraint[5]: ident-2: O lado esquerdo é inerentemente uma coleção, pelo que a expressão 'subject.identifier.value = %context.subject.identifier.value' pode falhar ou devolver falso se houver mais do que um item no conteúdo que está a ser avaliado
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.snapshot.element[24].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BRIndividuo-1.0
 ERROR: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.snapshot.element[40].constraint[1]: Error in constraint 'date-1' on element Composition.date with expression 'value.matches('^(200[1-9]|20[1-9]\\d|[2-9]\\d{3})-(0[1-9]|1[0-2])-(0[1-9]|[12]\\d|3[01])$')': Erro ao avaliar a expressão FHIRPath: A função matches só pode ser usada em string, uri, url, code, id mas encontrou [http://hl7.org/fhir/StructureDefinition/dateTime] (@char 7)
+WARNING: StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos: StructureDefinition.snapshot.element[41].type[0].targetProfile[0]: Não foi possível resolver o perfil http://www.saude.gov.br/fhir/r4/StructureDefinition/BREstabelecimentoSaude-1.0
+INFORMATION: Resource: The resource StructureDefinition/RNDSRegistroEletronicoPrescricaoMedicamentos could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRCOREN.json ==
+WARNING: Resource: The resource ValueSet/BRCOREN should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRCRF.json ==
+WARNING: Resource: The resource ValueSet/BRCRF should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRCRM.json ==
+WARNING: Resource: The resource ValueSet/BRCRM should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRCRO.json ==
+WARNING: Resource: The resource ValueSet/BRCRO should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRCategoriaCondicao.json ==
+WARNING: Resource: The resource ValueSet/BRCategoriaCondicao should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BREstadoDocumento-1.0.json ==
+INFORMATION: ValueSet/BREstadoDocumento-1.0: ValueSet.compose.include[0].concept[0]: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoDocumento-1.0: ValueSet.compose.include[0].concept[1]: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoDocumento-1.0: ValueSet.compose.include[0].concept[2]: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+INFORMATION: ValueSet/BREstadoDocumento-1.0: ValueSet.compose.include[0].concept[3]: Reference to draft CodeSystem http://hl7.org/fhir/composition-status|4.0.1 from active ValueSet http://www.saude.gov.br/fhir/r4/ValueSet/BREstadoDocumento-1.0|1.0.0
+WARNING: Resource: The resource ValueSet/BREstadoDocumento-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BREstadoResolucaoDiagnosticoProblema-1.0.json ==
+WARNING: Resource: The resource ValueSet/BREstadoResolucaoDiagnosticoProblema-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRJustificativaIndividuoNaoIdentificado-1.0.json ==
+WARNING: Resource: The resource ValueSet/BRJustificativaIndividuoNaoIdentificado-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BROcupacao-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BROcupacao-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: ValueSet.where(id = 'BROcupacao-1.0'): The value set expansion is too large, and only a subset has been displayed
 
 
 == input/resources/ValueSet-BROutrosProfissionais.json ==
+INFORMATION: ValueSet/BROutrosProfissionais: ValueSet.compose.include[0].concept[44]: Wrong Display Name 'CRN-CE-MA-PI' for https://terminologia.saude.gov.br/fhir/CodeSystem/BRConselhoProfissional#https://saude.gov.br/sid/crn-ce-ma-pi. Valid display is 'CRN-CE-MA_PI' (pt-BR) (for the language(s) 'pt-BR'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
+WARNING: Resource: The resource ValueSet/BROutrosProfissionais should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRProblemaDiagnostico.xml ==
+WARNING: Resource: The resource ValueSet/BRProblemaDiagnostico should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: ValueSet.where(id = 'BRProblemaDiagnostico'): The value set expansion is too large, and only a subset has been displayed
 
 
 == input/resources/ValueSet-BRSexo-1.0.json ==
+WARNING: Resource: The resource ValueSet/BRSexo-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRTerminologiaMedicamento.xml ==
+WARNING: Resource: The resource ValueSet/BRTerminologiaMedicamento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: ValueSet.where(id = 'BRTerminologiaMedicamento'): The value set expansion is too large, and only a subset has been displayed
 
 
 == input/resources/ValueSet-BRTipoDocumento-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRTipoDocumento-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRUnidadeMedidaMedicamento.xml ==
+WARNING: Resource: The resource ValueSet/BRUnidadeMedidaMedicamento should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == input/resources/ValueSet-BRViaAdministracao-1.0.xml ==
+WARNING: Resource: The resource ValueSet/BRViaAdministracao-1.0 should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
