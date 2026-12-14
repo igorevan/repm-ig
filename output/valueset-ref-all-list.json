@@ -193,8 +193,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.512"],
     "uses" : {
     },
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
-    "StructureDefinition-RNDSLotacaoProfissional.html" : "RNDSLotacaoProfissional"
+    "StructureDefinition-RNDSLotacaoProfissional.html" : "RNDSLotacaoProfissional",
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/doc-section-codes",
@@ -279,10 +279,10 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" : "Registro Eletrônico da Prescrição de Medicamentos - REPM",
     "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
-    "StructureDefinition-RNDSEstabelecimentoSaude.html" : "Estabelecimento de Saúde RNDS",
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
+    "StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" : "Registro Eletrônico da Prescrição de Medicamentos - REPM",
+    "StructureDefinition-RNDSEstabelecimentoSaude.html" : "Estabelecimento de Saúde RNDS"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -296,11 +296,11 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-RNDSProfissional.html" : "Profissional RNDS",
-    "StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" : "Registro Eletrônico da Prescrição de Medicamentos - REPM",
     "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
-    "StructureDefinition-RNDSEstabelecimentoSaude.html" : "Estabelecimento de Saúde RNDS",
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
+    "StructureDefinition-RNDSProfissional.html" : "Profissional RNDS",
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
+    "StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" : "Registro Eletrônico da Prescrição de Medicamentos - REPM",
+    "StructureDefinition-RNDSEstabelecimentoSaude.html" : "Estabelecimento de Saúde RNDS"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -314,13 +314,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-RNDSProfissional.html" : "Profissional RNDS",
-    "StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" : "Registro Eletrônico da Prescrição de Medicamentos - REPM",
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
-    "StructureDefinition-RNDSEstabelecimentoSaude.html" : "Estabelecimento de Saúde RNDS",
     "StructureDefinition-RNDSMedicamento.html" : "Medicamento",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
+    "StructureDefinition-RNDSLotacaoProfissional.html" : "RNDSLotacaoProfissional",
+    "StructureDefinition-RNDSProfissional.html" : "Profissional RNDS",
     "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
-    "StructureDefinition-RNDSLotacaoProfissional.html" : "RNDSLotacaoProfissional"
+    "StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" : "Registro Eletrônico da Prescrição de Medicamentos - REPM",
+    "StructureDefinition-RNDSEstabelecimentoSaude.html" : "Estabelecimento de Saúde RNDS"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/list-empty-reason",
@@ -558,11 +558,11 @@
     "sources" : ["2.16.840.1.113883.4.642.3.27"],
     "uses" : {
     },
-    "StructureDefinition-RNDSProfissional.html" : "Profissional RNDS",
-    "StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" : "Registro Eletrônico da Prescrição de Medicamentos - REPM",
     "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
-    "StructureDefinition-RNDSEstabelecimentoSaude.html" : "Estabelecimento de Saúde RNDS",
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
+    "StructureDefinition-RNDSProfissional.html" : "Profissional RNDS",
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
+    "StructureDefinition-RNDSRegistroEletronicoPrescricaoMedicamentos.html" : "Registro Eletrônico da Prescrição de Medicamentos - REPM",
+    "StructureDefinition-RNDSEstabelecimentoSaude.html" : "Estabelecimento de Saúde RNDS"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/timing-abbreviation",
