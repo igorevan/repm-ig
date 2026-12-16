@@ -98,8 +98,8 @@
     "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCIAP2"],
     "uses" : {
     },
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRSexo-1.0",
@@ -151,8 +151,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRUnidadeMedida"],
     "uses" : {
     },
-    "StructureDefinition-RNDSMedicamento.html" : "Medicamento",
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
+    "StructureDefinition-RNDSMedicamento.html" : "Medicamento"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRViaAdministracao-1.0",
