@@ -208,12 +208,20 @@
       <value value="input/resources" />
     </parameter>
     <parameter>
-      <code value="path-pages" />
-      <value value="input/pagecontent" />
-    </parameter>
-    <parameter>
       <code value="i18n-default-lang" />
       <value value="pt-BR" />
+    </parameter>
+    <parameter>
+      <code value="excludettl" />
+      <value value="true" />
+    </parameter>
+    <parameter>
+      <code value="wantGen-ttl-html" />
+      <value value="false" />
+    </parameter>
+    <parameter>
+      <code value="no-ig-database" />
+      <value value="true" />
     </parameter>
     <parameter>
       <code value="special-url-base" />

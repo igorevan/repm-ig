@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Terminologia de Produto Medicinal Virtual (VMP) na GS1.org - Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS v1.0.0
 
 ## CodeSystem: Terminologia de Produto Medicinal Virtual (VMP) na GS1.org 

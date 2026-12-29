@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Justificativa da Impossibilidade de Identificação do Indivíduo (CodeSystem) - Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS v1.0.0
 
 ## CodeSystem: Justificativa da Impossibilidade de Identificação do Indivíduo (CodeSystem) 

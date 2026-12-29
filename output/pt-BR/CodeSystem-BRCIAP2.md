@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Classificação Internacional de Atenção Primária - Segunda Edição (CIAP2) - Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS v1.0.0
 
 ## CodeSystem: Classificação Internacional de Atenção Primária - Segunda Edição (CIAP2) 

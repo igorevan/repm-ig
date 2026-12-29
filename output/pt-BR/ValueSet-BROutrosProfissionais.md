@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Conselhos regionais de outros profissionais da saúde do Brasil - Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS v1.0.0
 
 ## ValueSet: Conselhos regionais de outros profissionais da saúde do Brasil 

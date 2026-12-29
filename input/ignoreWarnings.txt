@@ -31,13 +31,11 @@ An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analy
 An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
 %The page skips a heading level%
 %history.html%
-%in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG%
+%Note that the ci-build refuses to build an IG that has these, whatever you accept here%
 
 # Erros relacionados a versão do validador da RNDS
 %é inerentemente uma coleção, pelo que a expressão%
+%The regex%
 
 # Erros relacionados ao template
 %globals-table.xhtml%
-
-# Relacionado às documentações dentro do IG
-%is not allowed here (html that isn't a page of its own) (this is not allowed on the ci-build)%

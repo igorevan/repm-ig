@@ -1,3 +1,5 @@
+This markdown file is for AI - see llms.txt
+
 # Resource Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS
 
 
@@ -15,7 +17,7 @@
   "title" : "Guia de Implementação do Registro Eletrônico de Prescrição de Medicamentos (REPM) da RNDS",
   "status" : "active",
   "experimental" : false,
-  "date" : "2026-12-16T11:25:56-03:00",
+  "date" : "2026-12-29T14:14:54-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
@@ -104,6 +106,39 @@
       {
         "url" : "value",
         "valueString" : "pt-BR"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "excludettl"
+      },
+      {
+        "url" : "value",
+        "valueString" : "true"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "wantGen-ttl-html"
+      },
+      {
+        "url" : "value",
+        "valueString" : "false"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "no-ig-database"
+      },
+      {
+        "url" : "value",
+        "valueString" : "true"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -566,6 +601,17 @@
       {
         "url" : "value",
         "valueString" : "true"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "wantGen-ttl"
+      },
+      {
+        "url" : "value",
+        "valueString" : "false"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     }],
@@ -1276,10 +1322,6 @@
     {
       "code" : "path-resource",
       "value" : "input/resources"
-    },
-    {
-      "code" : "path-pages",
-      "value" : "input/pagecontent"
     },
     {
       "code" : "path-resource",
